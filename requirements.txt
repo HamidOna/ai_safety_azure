@@ -1,0 +1,4 @@
+azure-ai-contentsafety
+azure-ai-textanalytics
+python-dotenv
+requests
